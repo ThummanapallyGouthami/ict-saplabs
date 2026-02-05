@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+      /* BACKGROUND IMAGE */
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* HEADER */
+header h1 {
+    text-align: center;
+    padding: 18px;
+    background: #c62828;
+    color: white;
+    margin: 0;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* MENU */
+.menu {
+    width: 70%;
+}
+
+/* CATEGORY */
+.category h2 {
+    background: #b71c1c;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* CARDS */
+.items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 12px;
+    text-align: center;
+}
+
+.card-body button {
+    background: #c62828;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* CART */
+.cart {
+    width: 30%;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* FEEDBACK */
+.feedback {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.feedback h2 {
+    background: #c62828;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.feedback textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* FOOTER */
+footer {
+    background: #212121;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
